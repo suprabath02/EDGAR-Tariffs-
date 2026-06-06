@@ -1,5 +1,7 @@
 # EDGAR Tariffs
 
+Practice project following Paul Goldsmith-Pinkham's web scraping tutorial on [Markus' Academy (Ep. 162-3)](https://www.youtube.com/watch?v=wqLZrKdevHs).
+
 Scrapes SEC EDGAR 10-K filings to study how trade-exposed firms disclosed tariff-related risks in Item 1A (Risk Factors) from 2022–2025.
 
 ## Project structure
